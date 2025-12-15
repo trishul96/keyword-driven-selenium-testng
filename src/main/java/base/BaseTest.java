@@ -21,7 +21,7 @@ public class BaseTest {
 
         ChromeOptions options = new ChromeOptions();
 
-        // ✅ ONLY REAL FIX
+    
         options.addArguments("--incognito");
 
         // Secondary hardening
