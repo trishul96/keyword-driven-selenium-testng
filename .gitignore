@@ -1,0 +1,14 @@
+# Maven
+/target/
+
+# Test outputs
+/test-output/
+/reports/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
